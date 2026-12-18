@@ -1,6 +1,6 @@
 # verbal-working-memory-eeg
 Computational investigation of verbal working memory using EEG and machine learning.
-# Neural Signatures of Verbal Working Memory
+# Decoding Working-Memory Load and Recall Success from EEG: Theta/Alpha Features and a Deep-Learning Comparison
 
 ## Project Overview
 
